@@ -1,0 +1,93 @@
+{
+  "train": {
+    "total": 3149,
+    "unique": 3149,
+    "empty": 0,
+    "shared_with_prior": 19,
+    "exclude_prior_0based": [
+      282,
+      363,
+      644,
+      778,
+      1069,
+      1070,
+      1075,
+      1568,
+      1641,
+      1652,
+      1819,
+      1830,
+      1845,
+      2191,
+      2196,
+      2224,
+      2252,
+      2922,
+      3033
+    ],
+    "source_matches": {
+      "original": 19,
+      "restaurant_xml": 19,
+      "transfer": 0
+    }
+  },
+  "val": {
+    "total": 400,
+    "unique": 400,
+    "empty": 0,
+    "shared_with_prior": 4,
+    "exclude_prior_0based": [
+      8,
+      252,
+      312,
+      346
+    ],
+    "source_matches": {
+      "original": 3,
+      "restaurant_xml": 4,
+      "transfer": 0
+    },
+    "in_train": 0
+  },
+  "test": {
+    "total": 400,
+    "unique": 400,
+    "empty": 0,
+    "shared_with_prior": 4,
+    "exclude_prior_0based": [
+      66,
+      169,
+      223,
+      248
+    ],
+    "source_matches": {
+      "original": 4,
+      "restaurant_xml": 4,
+      "transfer": 0
+    },
+    "in_train": 0,
+    "in_val": 0,
+    "retained": 396
+  },
+  "digests": {
+    "original-GERestaurant_test.jsonl": "b1cac43a16bb75bc48140cbe936185bf92ef46fe65693d18754f9b8c4b876354",
+    "original-GERestaurant_train.jsonl": "d2eaeed1074c18fba48ae6e63db7001eb08ecd5197b9399d3729abb55c314852",
+    "original-GERestaurant_train_full.jsonl": "30cfe70a7ce24f87780301c99b97d97be68959f9f9f382856acd6e3e5410800b",
+    "original-GERestaurant_val_full.jsonl": "2b52261aba47886e9e14009fdfe7d74c10ab7e604ca352d9593c18ce6088aa72",
+    "original-rest-16_test.jsonl": "74d8440f1b1a05e4b6c8f565ecd9d3380ab303e3fab98561a0025dc9b539b3bd",
+    "original-rest-16_train.jsonl": "fe4441a5ab1e95654a164790474c304352d4e77205ff8f9adcf9dfffab1a0130",
+    "original-rest-16_train_full.jsonl": "ead4a3f7ca5b097a6669a7fd28cb7bd7888e05d6f3361262cfb9a3cd792ac145",
+    "original-rest-16_val_full.jsonl": "23dc7974c12e66bc0de850cbcb4078b78b49df8ecaa351d140b5cad877ae217c",
+    "restaurant_xml-en15test.xml": "9a9570bebda154204bd1261ac53454cefafbd321b541fcc82d663f35b1fb3882",
+    "restaurant_xml-en15train.xml": "813c3bf02cfdce98e1eccac93eca46e0123ebd8a2848a506d18bd3c1be9037df",
+    "restaurant_xml-en16test.xml": "0a9a22375424fd7dd305abd4a5b8b7c1955f05382c5b6a0b75f85a8152043175",
+    "restaurant_xml-en16train.xml": "4ad20d6e7b3db590f038aae0de5d010c2e93e8c3028d7b821242fd4d69d2030d",
+    "restaurant_xml-es16test.xml": "195e6d6a05e2702a13206a2f2e401a6981025f29e623fdda7a66c52f737ed263",
+    "restaurant_xml-es16train.xml": "79ff31321d9277a77a735c84ce9e34d56e36e4e4338e294a58f536cc5a7c38f1",
+    "transfer-cs-test.json": "6a4c777dd98c111b3a77782a1061859b475c9cf7d82c06203b66deed9ff3cb8d",
+    "transfer-es-test.json": "54a66aa45953c09b3683fe819123b8c3d735c44fdf6aca04872c8e2c80ea403d",
+    "transfer-fr-test.json": "f8c818bbda64b01a37bd50cb735f74bfaa62ff257358ecaa3ed3b12c23b0dba3",
+    "transfer-nl-test.json": "a73f2d571d49345f4c148164d551757d9bf7f7d94a0ce3451b843daee7d6810c",
+    "transfer-ru-test.json": "e1f0e4a8c5fb520d8ef1ac7edaa581e5784ef8f6f683228d5f856772f21fbfba"
+  }
+}

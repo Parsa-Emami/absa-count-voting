@@ -1,0 +1,5 @@
+dataset,task,metric,method,mode,n,varying_groups,p,holm4_prefix
+rest-16,acsa,multiset,consensus_anchored_hybrid,prefix_sensitivity,17,17,0.0342559814453125,0.068511962890625
+rest-16,acsa,set,consensus_anchored_hybrid,prefix_sensitivity,17,17,0.280120849609375,0.280120849609375
+rest-16,acd,multiset,consensus_anchored_hybrid,prefix_sensitivity,17,16,0.00238037109375,0.009521484375
+rest-16,acd,set,consensus_anchored_hybrid,prefix_sensitivity,17,16,0.00872802734375,0.02618408203125

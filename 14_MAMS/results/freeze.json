@@ -1,0 +1,116 @@
+{
+  "inputs": {
+    "test": "cc0dc3c5b711653daa9ac886c6517d3ebf8752954b73715692d7765fec4a57f5",
+    "train": "24c6a1a9f769ec5a9a1fc9a63077001339cec65317e3e72cf053d8055ec5f1ac",
+    "val": "d4536b0ced8e77f53f88ff1835fcf561e0de02e41a509982f76eb9b8a375b2ed"
+  },
+  "partitions": {
+    "cal": {
+      "empty": 0,
+      "extra_gold": 0,
+      "keys": 590,
+      "max_labels": 5,
+      "min_labels": 2,
+      "opinions": 1325,
+      "sentences": 590
+    },
+    "choose": {
+      "empty": 0,
+      "extra_gold": 0,
+      "keys": 160,
+      "max_labels": 4,
+      "min_labels": 2,
+      "opinions": 351,
+      "sentences": 160
+    },
+    "fit": {
+      "empty": 0,
+      "extra_gold": 0,
+      "keys": 236,
+      "max_labels": 5,
+      "min_labels": 2,
+      "opinions": 529,
+      "sentences": 236
+    },
+    "train": {
+      "empty": 0,
+      "extra_gold": 0,
+      "keys": 2540,
+      "max_labels": 5,
+      "min_labels": 2,
+      "opinions": 5727,
+      "sentences": 2540
+    }
+  },
+  "reliability": [
+    0.8565005620082428,
+    0.8608981380065718,
+    0.7574559827524254,
+    0.751145038167939
+  ],
+  "selected_single": "acd_char",
+  "sha256": {
+    "../13_Spanish/requirements.txt": "f2872d684d500097760266c5eb6598e21c65178b1afe15bf3443d4bc31f37c03",
+    "../13_Spanish/sources.py": "84e049530cbc9d9a7c82975032987143e5679a7569ea81e1558471f2dc5c51bd",
+    "../13_Spanish/spanish.py": "bcad763455a29edcf8c7521bc55cbbe7437150a44162ad1607d611b3b231e1ea",
+    "PLAN.md": "cd2015b14d4bc20a63fe0f8c27aeff1a2cf27afd064e8250cf8f95547027ff30",
+    "fetch.py": "8b2b90e5581fc4398a6ab146746a2dfc02ba168723c1243f4c4576e6d2553607",
+    "mams.py": "02d6c0b0f41cef2115412b1a5f4e12c0eaa630b5ab743d7c4a7d3d8c5efdf9e4",
+    "overlap.json": "e1c2e28e7665836e1c4cd5f7a1ea73b2c602dbc8ae5d25633dfd9b20fd3048fe",
+    "overlap.py": "18d5f47175e682500d20883032a7bdf1115904e4010a264109333da659453983"
+  },
+  "thresholds": [
+    0.425,
+    0.4,
+    0.325,
+    0.4
+  ],
+  "training": {
+    "empty": 0,
+    "extra_gold": 0,
+    "keys": 3130,
+    "max_labels": 5,
+    "min_labels": 2,
+    "opinions": 7052,
+    "sentences": 3130
+  },
+  "trials": [
+    {
+      "eligible": true,
+      "macro": 0.8240953903659237,
+      "multi": 0.8147174770039421,
+      "presence": 0.8481532147742818,
+      "weight": 0.0
+    },
+    {
+      "eligible": true,
+      "macro": 0.8206447136323214,
+      "multi": 0.8559322033898306,
+      "presence": 0.8559322033898306,
+      "weight": 0.1
+    },
+    {
+      "eligible": true,
+      "macro": 0.8206447136323214,
+      "multi": 0.8559322033898306,
+      "presence": 0.8559322033898306,
+      "weight": 0.25
+    }
+  ],
+  "validation": {
+    "empty": 0,
+    "extra_gold": 0,
+    "keys": 396,
+    "max_labels": 5,
+    "min_labels": 2,
+    "opinions": 880,
+    "sentences": 396
+  },
+  "views": [
+    "acd_word",
+    "acd_char",
+    "acsa_word",
+    "acsa_char"
+  ],
+  "weight": 0.1
+}

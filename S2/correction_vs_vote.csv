@@ -1,0 +1,9 @@
+dataset,task,metric,base,method,gain_pp,varying_rows,exact_numerator,exact_denominator,p,holm8_extra
+rest-16,acsa,multiset,consensus_only,consensus_anchored_hybrid,0.0,0,1,1,1.0,1.0
+rest-16,acsa,set,consensus_only,consensus_anchored_hybrid,0.0,0,1,1,1.0,1.0
+rest-16,acd,multiset,consensus_only,consensus_anchored_hybrid,0.0,0,1,1,1.0,1.0
+rest-16,acd,set,consensus_only,consensus_anchored_hybrid,0.0,0,1,1,1.0,1.0
+GERestaurant,acsa,multiset,consensus_only,consensus_anchored_hybrid,-0.031082748103461455,15,1711,2048,0.83544921875,1.0
+GERestaurant,acsa,set,consensus_only,consensus_anchored_hybrid,0.025096605079544254,9,13,16,0.8125,1.0
+GERestaurant,acd,multiset,consensus_only,consensus_anchored_hybrid,0.14131736526945549,15,3847,8192,0.4696044921875,1.0
+GERestaurant,acd,set,consensus_only,consensus_anchored_hybrid,0.1518090544977757,8,37,128,0.2890625,1.0

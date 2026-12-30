@@ -1,0 +1,5 @@
+dataset,task,V,target_k,max_gold,gold_repeat_rows,vote_multi,vote_binary_multi,strict_multi,tie_sensitive_rows,correction_rows,correction_cells,changed_set_rows
+rest-16,acsa,6,3,22,56,84.08551068883611,80.14934660858744,82.08673790069139,65,0,0,0
+GERestaurant,acsa,5,3,9,118,87.8048780487805,85.05650899958141,87.8048780487805,0,15,16,9
+rest-16,acd,8,2,22,64,87.11217183770883,83.04020100502512,86.11793611793611,39,0,0,0
+GERestaurant,acd,7,2,9,133,89.2,86.27946127946127,89.2,0,16,18,9

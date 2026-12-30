@@ -1,0 +1,114 @@
+{
+  "acd": {
+    "single": "acd_char",
+    "trials": [
+      {
+        "eligible": true,
+        "macro": 0.4179247887540871,
+        "multi": 0.6527777777777778,
+        "presence": 0.6817325800376648,
+        "weight": 0.0
+      },
+      {
+        "eligible": false,
+        "macro": 0.3596628069692367,
+        "multi": 0.6441947565543071,
+        "presence": 0.6733870967741935,
+        "weight": 0.1
+      },
+      {
+        "eligible": false,
+        "macro": 0.3596628069692367,
+        "multi": 0.6441947565543071,
+        "presence": 0.6733870967741935,
+        "weight": 0.25
+      }
+    ],
+    "view_scores": {
+      "acd_char": 0.6738794435857806,
+      "acd_word": 0.6726190476190477,
+      "acsa_char": 0.6446043165467625,
+      "acsa_word": 0.6551181102362205,
+      "split_char": 0.6391437308868502,
+      "split_word": 0.6436781609195402
+    },
+    "weight": 0.0
+  },
+  "acsa": {
+    "single": "acsa_char",
+    "trials": [
+      {
+        "eligible": true,
+        "macro": 0.172430482202674,
+        "multi": 0.5311475409836065,
+        "presence": 0.5400696864111498,
+        "weight": 0.0
+      },
+      {
+        "eligible": true,
+        "macro": 0.16861458695682435,
+        "multi": 0.5436507936507936,
+        "presence": 0.5594989561586639,
+        "weight": 0.1
+      },
+      {
+        "eligible": true,
+        "macro": 0.16861458695682435,
+        "multi": 0.5436507936507936,
+        "presence": 0.5594989561586639,
+        "weight": 0.25
+      }
+    ],
+    "view_scores": {
+      "acsa_char": 0.5640287769784172,
+      "acsa_word": 0.5511811023622047,
+      "split_char": 0.5535168195718655,
+      "split_word": 0.5373563218390804
+    },
+    "weight": 0.1
+  },
+  "inputs": {
+    "test": "195e6d6a05e2702a13206a2f2e401a6981025f29e623fdda7a66c52f737ed263",
+    "train": "79ff31321d9277a77a735c84ce9e34d56e36e4e4338e294a58f536cc5a7c38f1"
+  },
+  "software": {
+    "PLAN.md": "13d6d94e0f2d24633fb89bad707c50e29b939d5ad22dd1077642312937c5a52b",
+    "requirements.txt": "f2872d684d500097760266c5eb6598e21c65178b1afe15bf3443d4bc31f37c03",
+    "sources.py": "84e049530cbc9d9a7c82975032987143e5679a7569ea81e1558471f2dc5c51bd",
+    "spanish.py": "bcad763455a29edcf8c7521bc55cbbe7437150a44162ad1607d611b3b231e1ea"
+  },
+  "split": {
+    "expert_cal": {
+      "empty": 20,
+      "opinions": 353,
+      "reviews": 91,
+      "sentences": 218
+    },
+    "fit": {
+      "empty": 22,
+      "opinions": 267,
+      "reviews": 65,
+      "sentences": 182
+    },
+    "train": {
+      "empty": 219,
+      "opinions": 1808,
+      "reviews": 398,
+      "sentences": 1300
+    },
+    "weight": {
+      "empty": 59,
+      "opinions": 290,
+      "reviews": 63,
+      "sentences": 245
+    }
+  },
+  "thresholds": {
+    "acd_char": 0.4,
+    "acd_word": 0.375,
+    "acsa_char": 0.3,
+    "acsa_word": 0.35,
+    "split_char": 0.3,
+    "split_word": 0.275
+  }
+}

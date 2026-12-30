@@ -1,0 +1,23 @@
+test_budget_and_abstention (__main__.Checks.test_budget_and_abstention) ... ok
+test_cross_split_identity (__main__.Checks.test_cross_split_identity) ... ok
+test_denominator (__main__.Checks.test_denominator) ... ok
+test_duplicate_projections (__main__.Checks.test_duplicate_projections) ... ok
+test_exact_swap_across_seeds (__main__.Checks.test_exact_swap_across_seeds) ... ok
+test_grouped_majority (__main__.Checks.test_grouped_majority) ... ok
+test_immutable_lock (__main__.Checks.test_immutable_lock) ... ok
+test_init_no_test_file_needed (__main__.Checks.test_init_no_test_file_needed) ... ok
+test_invalid_empty (__main__.Checks.test_invalid_empty) ... ok
+test_mocked_thirty_job_protocol (__main__.Checks.test_mocked_thirty_job_protocol) ... ok
+test_no_special_injection (__main__.Checks.test_no_special_injection) ... ok
+test_only_response_labels (__main__.Checks.test_only_response_labels) ... ok
+test_permutation_and_holm (__main__.Checks.test_permutation_and_holm) ... ok
+test_rights_gate (__main__.Checks.test_rights_gate) ... ok
+test_synthetic_receipt_replay (__main__.Checks.test_synthetic_receipt_replay) ... ok
+test_tamper (__main__.Checks.test_tamper) ... ok
+test_text_group_transitivity (__main__.Checks.test_text_group_transitivity) ... ok
+test_token_budget (__main__.Checks.test_token_budget) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.415s
+
+OK

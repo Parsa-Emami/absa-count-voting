@@ -1,0 +1,155 @@
+{
+ "coursera_en": {
+  "train": 1278,
+  "dev": 336,
+  "test": 566,
+  "dev_train": 15,
+  "test_train": 4,
+  "test_dev": 2,
+  "test_prior": 1,
+  "exclude_positions_0based": [
+   68
+  ],
+  "retained": 560
+ },
+ "coursera_de": {
+  "train": 1278,
+  "dev": 336,
+  "test": 566,
+  "dev_train": 16,
+  "test_train": 7,
+  "test_dev": 3,
+  "test_prior": 1,
+  "exclude_positions_0based": [
+   245
+  ],
+  "retained": 557
+ },
+ "food_en": {
+  "train": 1278,
+  "dev": 312,
+  "test": 522,
+  "dev_train": 8,
+  "test_train": 5,
+  "test_dev": 0,
+  "test_prior": 2,
+  "exclude_positions_0based": [
+   484,
+   515
+  ],
+  "retained": 517
+ },
+ "food_de": {
+  "train": 1278,
+  "dev": 312,
+  "test": 522,
+  "dev_train": 8,
+  "test_train": 6,
+  "test_dev": 0,
+  "test_prior": 2,
+  "exclude_positions_0based": [
+   209,
+   484
+  ],
+  "retained": 516
+ },
+ "hotel_en": {
+  "train": 1255,
+  "dev": 308,
+  "test": 584,
+  "dev_train": 5,
+  "test_train": 8,
+  "test_dev": 3,
+  "test_prior": 4,
+  "exclude_positions_0based": [
+   279,
+   298,
+   331,
+   369
+  ],
+  "retained": 572
+ },
+ "hotel_de": {
+  "train": 1255,
+  "dev": 308,
+  "test": 584,
+  "dev_train": 3,
+  "test_train": 6,
+  "test_dev": 4,
+  "test_prior": 2,
+  "exclude_positions_0based": [
+   69,
+   279
+  ],
+  "retained": 574
+ },
+ "laptop_en": {
+  "train": 1264,
+  "dev": 326,
+  "test": 532,
+  "dev_train": 5,
+  "test_train": 4,
+  "test_dev": 0,
+  "test_prior": 2,
+  "exclude_positions_0based": [
+   268,
+   521
+  ],
+  "retained": 528
+ },
+ "laptop_de": {
+  "train": 1264,
+  "dev": 326,
+  "test": 532,
+  "dev_train": 6,
+  "test_train": 3,
+  "test_dev": 0,
+  "test_prior": 0,
+  "exclude_positions_0based": [],
+  "retained": 529
+ },
+ "phone_en": {
+  "train": 1276,
+  "dev": 307,
+  "test": 522,
+  "dev_train": 0,
+  "test_train": 1,
+  "test_dev": 0,
+  "test_prior": 0,
+  "exclude_positions_0based": [],
+  "retained": 521
+ },
+ "phone_de": {
+  "train": 1276,
+  "dev": 307,
+  "test": 522,
+  "dev_train": 1,
+  "test_train": 2,
+  "test_dev": 0,
+  "test_prior": 0,
+  "exclude_positions_0based": [],
+  "retained": 520
+ },
+ "sight_en": {
+  "train": 1181,
+  "dev": 281,
+  "test": 524,
+  "dev_train": 0,
+  "test_train": 0,
+  "test_dev": 0,
+  "test_prior": 0,
+  "exclude_positions_0based": [],
+  "retained": 524
+ },
+ "sight_de": {
+  "train": 1181,
+  "dev": 281,
+  "test": 524,
+  "dev_train": 0,
+  "test_train": 1,
+  "test_dev": 0,
+  "test_prior": 0,
+  "exclude_positions_0based": [],
+  "retained": 523
+ }
+}

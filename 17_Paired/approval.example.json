@@ -1,0 +1,18 @@
+{
+  "corpus": "",
+  "reviewer": "",
+  "decision_date": "",
+  "dataset_version": "",
+  "license_basis": "",
+  "platform_material": null,
+  "platform_applicability": "",
+  "platform_training_cleared": false,
+  "platform_decision_reference": "",
+  "privacy_and_retention": "",
+  "model_terms_basis": "",
+  "fine_tuning_both_models": false,
+  "local_inference": false,
+  "local_storage": false,
+  "model_access_authorized": false,
+  "applicable_restrictions_resolved": false
+}

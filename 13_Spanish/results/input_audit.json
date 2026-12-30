@@ -1,0 +1,59 @@
+{
+  "raw_train": {
+    "rows": 2070,
+    "reviews": 627,
+    "opinions": 2720,
+    "no_opinion": 444,
+    "out_of_scope": 124,
+    "conflict_rows": 1
+  },
+  "raw_test": {
+    "rows": 881,
+    "reviews": 268,
+    "opinions": 1072,
+    "no_opinion": 204,
+    "out_of_scope": 31,
+    "conflict_rows": 0
+  },
+  "in_scope_test": {
+    "rows": 850,
+    "reviews": 261,
+    "opinions": 1072,
+    "no_opinion": 173,
+    "out_of_scope": 0,
+    "conflict_rows": 0
+  },
+  "shared_text": {
+    "rows": 25,
+    "reviews": 22,
+    "opinions": 17,
+    "no_opinion": 8,
+    "out_of_scope": 0,
+    "conflict_rows": 0
+  },
+  "shared_clean": {
+    "rows": 52,
+    "reviews": 47,
+    "opinions": 39,
+    "no_opinion": 13,
+    "out_of_scope": 0,
+    "conflict_rows": 0
+  },
+  "after_overlap_only": {
+    "rows": 647,
+    "reviews": 214,
+    "opinions": 839,
+    "no_opinion": 124,
+    "out_of_scope": 0,
+    "conflict_rows": 0
+  },
+  "duplicate_full_reviews": 1,
+  "strict": {
+    "rows": 646,
+    "reviews": 213,
+    "opinions": 838,
+    "no_opinion": 124,
+    "out_of_scope": 0,
+    "conflict_rows": 0
+  }
+}
