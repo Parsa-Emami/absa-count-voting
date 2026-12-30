@@ -1,6 +1,6 @@
 # Cross-task voting in aspect-based sentiment analysis
 
-**Research artifacts, version 1.0.0 · 30 December 2026**
+**Research artifacts, version 1.0.1 · 30 December 2026**
 
 When two opinions collapse to one category after projection, scoring the presence of the category and scoring the number of occurrences can rank systems differently. This repository provides executable statistical checks and derived aggregate evidence. The example below illustrates the effect on 396 English restaurant sentences from MAMS after an overlap screen.
 
@@ -35,6 +35,7 @@ python -B S2/replay_aggregates.py --output /tmp/absa_exact.csv
 | [14_MAMS](14_MAMS) | English control, corrected presence denominator and original analysis receipt |
 | [16_Resources](16_Resources) | Archived timer analysis and same-panel deployment comparisons |
 | [17_Paired](17_Paired) | Proposed 30-job experiment with offline CPU checks. GPU runs are pending. |
+| [18_Sensitivity](18_Sensitivity) | MobASA results after screening for normalized train–test matches |
 
 See individual protocols for dependencies, exclusions and split logic. Keep the Spanish and MAMS folders together. Each archived hash records file identity. No public preregistration is claimed. The two Spanish analyses share their 677 opinion-bearing sentences. The original experiments used released language-model outputs and new CPU predictors. There are no new Gemma or Llama fine-tuning measurements in this version.
 
